@@ -13,6 +13,7 @@ Apenas le pidas un sitio, Claude te pregunta cuál de los dos caminos vas a usar
 
 - Te pide el **brand kit** antes de empezar: cada sitio sale 100% personalizado, no genérico.
 - **Landing o one page:** te da la página completa en un solo bloque.
+- **Primero que nada, el hero:** en cada página revisa que el título principal y el texto de abajo digan de qué se trata y a quién le habla. Si vos le das los textos y no queda claro, te avisa y te propone otra versión.
 - **Sitio con varias páginas:** te da por separado el header, el footer y el contenido de cada página. Cada uno se ve bien solo, así que podés revisarlos en la vista previa antes de pegarlos.
 - Arma la página por **secciones de ancho completo**, con un **container de 1200 px** adentro y 1, 2 o 3 columnas.
 - Usa tus textos **tal cual**. Si los escribe Claude, salen optimizados.
